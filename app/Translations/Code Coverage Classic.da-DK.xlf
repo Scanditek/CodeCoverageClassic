@@ -39,6 +39,120 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table ERV Code Coverage Setup - Field Style Objects - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 2287086880 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>BOM Components (Edit)</source>
+          <target>Styklistekomponenter (Rediger)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3967890522 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if the BOM component is itself an assembly BOM.</source>
+          <target>Angiver, om styklistekomponenten selv er en montagestykliste.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Assembly BOM - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3953822866 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a description of the parent item's BOM.</source>
+          <target>Angiver en beskrivelse af den overordnede vares stykliste.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control BOM Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a description of the BOM component.</source>
+          <target>Angiver en beskrivelse af styklistekomponenten.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 1829800903 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies which component the BOM component is installed in.</source>
+          <target>Angiver, hvilken komponent styklistekomponenten er installeret i.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Installed in Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3567287514 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the line number of the BOM component that this component is installed in.</source>
+          <target>Angiver linjenummeret på den styklistekomponent, som denne komponent er installeret i.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Installed in Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3546143187 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total number of days required to produce the item.</source>
+          <target>Angiver det samlede antal dage, der kræves for at producere varen.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Lead-Time Offset - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3320823955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the line number of the BOM component.</source>
+          <target>Angiver styklistekomponentens linjenummer.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 1747721638 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a machine that should be used when processing the component.</source>
+          <target>Angiver en maskine, der skal bruges ved behandling af komponenten.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Machine No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the item or resource used as a BOM component.</source>
+          <target>Angiver nummeret på den vare eller ressource, der bruges som styklistekomponent.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3016667202 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the parent item that the BOM component belongs to.</source>
+          <target>Angiver nummeret på den overordnede vare, som styklistekomponenten tilhører.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Parent Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 56735747 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the position of the component on the bill of material.</source>
+          <target>Angiver komponentens placering på styklisten.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Position - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 2558131941 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the component's position in the BOM structure.</source>
+          <target>Angiver komponentens placering i styklistestrukturen.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Position 2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3195828558 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the third reference number for the component position on a bill of material.</source>
+          <target>Angiver det tredje referencenummer for komponentens placering på en stykliste.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Position 3 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3196119024 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many units of the BOM component are required to assemble one unit of the parent item.</source>
+          <target>Angiver, hvor mange enheder af styklistekomponenten der kræves for at montere én enhed af den overordnede vare.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Quantity per - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 2611207985 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how the cost of the resource on the line is allocated during assembly.</source>
+          <target>Angiver, hvordan omkostningen for ressourcen på linjen fordeles under montage.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Resource Usage Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the BOM component is an item or a resource.</source>
+          <target>Angiver, om styklistekomponenten er en vare eller en ressource.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 2385270358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how each unit of the item or resource is measured.</source>
+          <target>Angiver, hvordan hver enhed af varen eller ressourcen måles.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Unit of Measure Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2287086880 - Control 3450651614 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the variant of the item on the line.</source>
+          <target>Angiver varianten af varen på linjen.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ERV BOM Component List - Control Variant Code - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 2147479708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Coverage Code</source>
           <target state="needs-adaptation">Code Coverage Classic</target>
@@ -300,7 +414,7 @@
         </trans-unit>
         <trans-unit id="Page 691020650 - Control 3967890522 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies if the item is an assembly BOM, meaning it has BOM components.</source>
-          <target state="needs-translation"/>
+          <target>Angiver, om varen er en montagestykliste, dvs. at den har styklistekomponenter.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control Assembly BOM - Property ToolTip</note>
         </trans-unit>
@@ -324,7 +438,7 @@
         </trans-unit>
         <trans-unit id="Page 691020650 - Control 1379140461 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the number of BOM component lines for the item.</source>
-          <target state="needs-translation"/>
+          <target>Angiver antallet af styklistekomponentlinjer for varen.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page ERV Item List - Control ERV No. of BOM Components - Property ToolTip</note>
         </trans-unit>
@@ -474,7 +588,7 @@
         </trans-unit>
         <trans-unit id="TableExtension 376045944 - Field 1379140461 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3276313895">
           <source>Specifies the number of BOM component lines for the item.</source>
-          <target state="needs-translation"/>
+          <target>Angiver antallet af styklistekomponentlinjer for varen.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension ERV Item - Field ERV No. of BOM Components - Property ToolTip</note>
         </trans-unit>

@@ -6,6 +6,7 @@ permissionset 53575 "ERV All"
 
     Permissions =
          codeunit "ERV Coverage Setup Install" = X,
+         page "ERV BOM Component List" = X,
          page "ERV Code Classic" = X,
          page "ERV Code Coverage Setup" = X,
          page "ERV Coverage Classic" = X,
